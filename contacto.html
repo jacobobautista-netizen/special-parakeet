@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto y Cotizaciones | MASTECI</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="background-bubbles" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- HEADER UNIFICADO -->
+    <header class="header">
+        <div class="logo">
+            <a href="index.html"><img src="img/logo.png" alt="Logo MASTECI" class="logo-img"></a>
+        </div>
+        <nav class="nav">
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index.html#quienes-somos">Quiénes somos</a></li>
+                <li class="dropdown">
+                    <a href="index.html#soluciones">Soluciones ▾</a>
+                    <ul class="dropdown-content">
+                        <li><a href="index.html#soluciones">Áreas Especializadas</a></li>
+                        <li><a href="index.html#productos">Productos</a></li>
+                        <li><a href="index.html#servicios">Servicios</a></li>
+                    </ul>
+                </li>
+                <li><a href="index.html#socios">Socios</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MISMO HERO DE LA PÁGINA PRINCIPAL SIN BOTONES DE REGRESO -->
+    <section class="hero">
+        <div class="hero-slideshow">
+            <div class="slide slide-1"></div>
+            <div class="slide slide-2"></div>
+            <div class="slide slide-3"></div>
+        </div>
+        <div class="hero-content">
+            <h1>Informes y Cotizaciones</h1>
+            <p>Envíanos los detalles de tu requerimiento técnico y un especialista de MASTECI te responderá a la brevedad.</p>
+        </div>
+    </section>
+
+    <!-- FORMULARIO DE CONTACTO -->
+    <section class="section">
+        <div class="contact-card shadow-box">
+            <div class="contact-image-col">
+                <img src="img/tecnico.jpg" alt="Nuestros técnicos te contactarán">
+                <div class="contact-image-caption">
+                    <h3>Nuestros técnicos te contactarán</h3>
+                    <p>Completa tus datos y un especialista atenderá tu requerimiento.</p>
+                </div>
+            </div>
+            <div class="contact-form-col">
+                <form id="contactForm" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo:</label>
+                        <input type="text" id="nombre" placeholder="Ejemplo: Juan Pérez">
+                        <span class="error-msg" id="errorNombre"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo electrónico:</label>
+                        <input type="email" id="email" placeholder="correo@ejemplo.com">
+                        <span class="error-msg" id="errorEmail"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono (10 dígitos):</label>
+                        <input type="tel" id="telefono" placeholder="5512345678" maxlength="10">
+                        <span class="error-msg" id="errorTelefono"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje / Requerimiento:</label>
+                        <textarea id="mensaje" rows="4" placeholder="Describa su proyecto..."></textarea>
+                        <span class="error-msg" id="errorMensaje"></span>
+                    </div>
+                    <button type="submit" class="btn-animado">Enviar Solicitud</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER UNIFICADO -->
+    <div id="footer-placeholder"></div>
+    <script src="footer.js"></script>
+
+    <script>
+        const form = document.getElementById('contactForm');
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const nombre = document.getElementById('nombre');
+            const email = document.getElementById('email');
+            const telefono = document.getElementById('telefono');
+            const mensaje = document.getElementById('mensaje');
+            let ok = true;
+
+            document.getElementById('errorNombre').textContent = nombre.value.trim() ? '' : (ok = false, 'Ingresa tu nombre.');
+            document.getElementById('errorEmail').textContent = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim()) ? '' : (ok = false, 'Correo inválido.');
+            document.getElementById('errorTelefono').textContent = telefono.value.trim().length === 10 ? '' : (ok = false, 'Debe tener 10 dígitos.');
+            document.getElementById('errorMensaje').textContent = mensaje.value.trim() ? '' : (ok = false, 'Escribe un mensaje.');
+
+            if (ok) {
+                alert('¡Solicitud enviada con éxito! Nuestros técnicos te contactarán pronto.');
+                form.reset();
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MASTECI | Mantenimientos y Servicios Técnicos Industriales</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <a href="index.html"><img src="img/logo.png" alt="Logo MASTECI" class="logo-img"></a>
+        </div>
+        <nav class="nav">
+            <ul class="menu">
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="#quienes-somos">Quiénes somos</a></li>
+                <li class="dropdown">
+                    <a href="#soluciones">Soluciones ▾</a>
+                    <ul class="dropdown-content">
+                        <li><a href="#soluciones">Áreas Especializadas</a></li>
+                        <li><a href="#productos">Productos</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                    </ul>
+                </li>
+                <li><a href="#socios">Socios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+        <div class="hero-slideshow">
+            <div class="slide slide-1"></div>
+            <div class="slide slide-2"></div>
+            <div class="slide slide-3"></div>
+        </div>
+        <div class="hero-content">
+            <h2>MASTECI: Mantenimientos y Servicios Técnicos Industriales</h2>
+            <p>Especialistas en mecánica, eléctrica, automatización e infraestructura industrial.</p>
+        </div>
+    </section>
+
+    <!-- 4 CARDS DE SOLUCIONES: TODA LA CARD ES ENLACE DIRECTO SIN BOTÓN -->
+    <section id="soluciones" class="section color-shift-section">
+        <h2 class="section-title">Soluciones Industriales</h2>
+        <p class="section-subtitle">Selecciona cualquiera de nuestras cuatro divisiones técnicas para conocer sus especificaciones.</p>
+        
+        <div class="cards-container cards-4-grid">
+            <a href="automatizacion.html" class="card shadow-box card-link-wrapper">
+                <img src="img/automatizacion/robots.png" alt="Automatización e IA">
+                <h3>Automatización e IA</h3>
+                <p>Sistemas PLC, visión artificial e inteligencia artificial aplicada al control industrial.</p>
+            </a>
+
+            <a href="mantenimiento.html" class="card shadow-box card-link-wrapper">
+                <img src="img/servicios/mantenimientos.jpg" alt="Mantenimiento CNC">
+                <h3>Mantenimiento CNC</h3>
+                <p>Diagnóstico preventivo, calibración y soporte mecánico-eléctrico para maquinaria CNC.</p>
+            </a>
+
+            <a href="paneles-hmi.html" class="card shadow-box card-link-wrapper">
+                <img src="img/productos/hmi.png" alt="Paneles HMI y Control">
+                <h3>Paneles HMI y Control</h3>
+                <p>Interfaces Hombre-Máquina táctiles y controladores de presión de alta precisión.</p>
+            </a>
+
+            <a href="infraestructura.html" class="card shadow-box card-link-wrapper">
+                <img src="img/productos/fuentes_poder.jpg" alt="Infraestructura y Energía">
+                <h3>Infraestructura y Energía</h3>
+                <p>Fuentes de poder reguladas, tableros eléctricos y gestión ambiental ISO 14001.</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- QUIÉNES SOMOS -->
+    <section id="quienes-somos" class="section">
+        <h2 class="section-title">Quiénes Somos</h2>
+        <div class="cards-container">
+            <div class="card shadow-box">
+                <img src="img/automatizacion/empresa.jpg" alt="Nuestra Empresa">
+                <h3>Nuestra Empresa</h3>
+                <p>Masteci es una empresa de nueva formación que se integra al sector industrial para brindar productos y servicios a las diversas necesidades que el sector constantemente requiere. Contamos con personal técnico calificado para intervenir a nivel mecánico, eléctrico y de infraestructura.</p>
+            </div>
+            <div class="card shadow-box">
+                <img src="img/automatizacion/sr.jpg" alt="Misión y Visión">
+                <h3>Misión y Visión</h3>
+                <p><strong>Misión:</strong> Brindar soluciones técnicas al sector industrial para mejoras del proceso productivo y de expansión.<br><br>
+                <strong>Visión:</strong> Ser proveedor de servicios a nivel nacional con la más amplia cobertura, reduciendo cada vez nuestros tiempos de entrega y mejorando siempre nuestras opciones de propuesta.</p>
+            </div>
+            <div class="card shadow-box">
+                <img src="img/ssr.jpg" alt="Compromiso ESR">
+                <h3>Empresa Socialmente Responsable</h3>
+                <p>Como empresa socialmente responsable, trabajamos con la norma ISO 14001, apegándonos al cuidado del entorno. Fomentamos la cultura del uso responsable de productos que promuevan la protección del medio ambiente en todos los procesos en los que participamos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTOS (CARDS REVERSIBLES) -->
+    <section id="productos" class="section bg-light">
+        <h2 class="section-title">Nuestros Productos</h2>
+        <div class="cards-container">
+            <div class="card flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front shadow-box">
+                        <img src="img/productos/fuentes_poder.jpg" alt="Fuentes de poder">
+                        <h3>Fuentes de poder</h3>
+                    </div>
+                    <div class="flip-card-back shadow-box">
+                        <h3>Fuentes de poder</h3>
+                        <p>Suministro de fuentes de alimentación industrial de alta eficiencia, garantizando energía continua y estable para proteger sus sistemas críticos contra variaciones de voltaje.</p>
+                        <a href="contacto.html" class="btn-card">Cotizar Producto</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front shadow-box">
+                        <img src="img/productos/pressure_M_control.png" alt="Pressure M Control">
+                        <h3>Pressure M Control</h3>
+                    </div>
+                    <div class="flip-card-back shadow-box">
+                        <h3>Pressure M Control</h3>
+                        <p>Soluciones de alta precisión para la medición y control de presión. Equipos robustos diseñados para operar en ambientes industriales exigentes, asegurando confiabilidad y exactitud.</p>
+                        <a href="contacto.html" class="btn-card">Cotizar Producto</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front shadow-box">
+                        <img src="img/productos/hmi.png" alt="Paneles HMI">
+                        <h3>Paneles HMI</h3>
+                    </div>
+                    <div class="flip-card-back shadow-box">
+                        <h3>Paneles HMI</h3>
+                        <p>Interfaces Hombre-Máquina (HMI) de vanguardia. Optimice el monitoreo y operación de sus líneas de producción con pantallas intuitivas de respuesta rápida y alta durabilidad.</p>
+                        <a href="contacto.html" class="btn-card">Cotizar Producto</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS (CARDS REVERSIBLES) -->
+    <section id="servicios" class="section">
+        <h2 class="section-title">Nuestros Servicios</h2>
+        <div class="cards-container">
+            <div class="card flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front shadow-box">
+                        <img src="img/servicios/mantenimientos.jpg" alt="Mantenimientos Preventivos">
+                        <h3>Mantenimientos Preventivos</h3>
+                    </div>
+                    <div class="flip-card-back shadow-box">
+                        <h3>Mantenimientos Preventivos</h3>
+                        <p>Rutinas de inspección y ajuste mecánico-eléctrico diseñadas para maximizar la vida útil de su maquinaria, reduciendo costos operativos y evitando paros no programados.</p>
+                        <a href="contacto.html" class="btn-card">Cotizar Servicio</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front shadow-box">
+                        <img src="img/servicios/tableros.jpg" alt="Implementación de Tableros">
+                        <h3>Implementación de Tableros</h3>
+                    </div>
+                    <div class="flip-card-back shadow-box">
+                        <h3>Implementación de Tableros</h3>
+                        <p>Diseño, armado e instalación de tableros de control y automatización a la medida. Cumplimos con estrictas normativas industriales para un funcionamiento seguro y eficiente.</p>
+                        <a href="contacto.html" class="btn-card">Cotizar Servicio</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front shadow-box">
+                        <img src="img/servicios/servicios_tecnicos_cnc.png" alt="Servicios Técnicos a CNC">
+                        <h3>Servicios Técnicos a CNC</h3>
+                    </div>
+                    <div class="flip-card-back shadow-box">
+                        <h3>Servicios Técnicos a CNC</h3>
+                        <p>Soporte especializado para maquinaria de Control Numérico Computarizado (CNC). Ofrecemos diagnóstico, reparación y ajuste para mantener la máxima precisión en su producción.</p>
+                        <a href="contacto.html" class="btn-card">Cotizar Servicio</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEO GENERADO CON IA -->
+    <section class="section bg-light">
+        <h2 class="section-title">Mantenimiento Eléctrico y Tableros de Control</h2>
+        <div class="video-single-box">
+            <div class="video-card">
+                <div class="video-card-header">
+                    <h3><i class="fa-solid fa-bolt"></i> Diagnóstico y Reparación de Cableado Industrial</h3>
+                </div>
+                <div class="video-wrapper">
+                    <video controls preload="metadata">
+                        <source src="video/video_ia.mp4" type="video/mp4">
+                        Tu navegador no soporta la reproducción de video MP4.
+                    </video>
+                </div>
+                <p>Intervención técnica especializada en tableros eléctricos, revisión de conexiones y mantenimiento preventivo para garantizar la continuidad operativa de la planta.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOCIOS -->
+    <section id="socios" class="section">
+        <h2 class="section-title">Socios y Colaboraciones</h2>
+        <div class="cards-container">
+            <div class="card shadow-box">
+                <div class="logos-row">
+                    <span class="partner-badge">PROFYSA <small>S.A. DE C.V.</small></span>
+                    <span class="partner-badge">HUBA <small>S.A. DE C.V.</small></span>
+                </div>
+                <h3>Red de Socios Comerciales</h3>
+                <p>Actualmente nuestra compañía cuenta con una sólida red de trabajo que incluye a los proveedores <strong>PROFYSA S.A. de C.V.</strong> y <strong>HUBA S.A. de C.V.</strong>, lo que nos permite ejecutar proyectos industriales de gran magnitud con respaldo total.</p>
+            </div>
+
+            <div class="card shadow-box">
+                <div class="logos-row">
+                    <span class="partner-badge">MELC. SERVO <small>MITSUBISHI</small></span>
+                    <span class="partner-badge">SICA <small>S.A. DE C.V.</small></span>
+                    <span class="partner-badge">GRUPO LA CORONA</span>
+                </div>
+                <h3>Colaboraciones Estratégicas</h3>
+                <p>Masteci ha trabajado de la mano con <strong>MELC. SERVO de Mitsubishi</strong> y empresas como <strong>SICA S.A. de C.V.</strong> para el desarrollo e implementación de proyectos clave en <strong>GRUPO LA CORONA</strong>.</p>
+            </div>
+        </div>
+    </section>
+
+    <div id="footer-placeholder"></div>
+    <script src="footer.js"></script>
+</body>
+</html>
